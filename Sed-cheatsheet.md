@@ -87,3 +87,4 @@ sed '1!G;h;$!d'
 * [Pattern and Hold space](https://stackoverflow.com/questions/12833714/the-concept-of-hold-space-and-pattern-space-in-sed)
 * [Branching](https://www.thegeekstuff.com/2009/12/unix-sed-tutorial-6-examples-for-sed-branching-operation/)
 * [One-liners explained](http://www.catonmat.net/blog/sed-one-liners-explained-part-one/)
+* [More examples](https://linuxconfig.org/learning-linux-commands-sed)
