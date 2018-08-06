@@ -76,6 +76,11 @@ after each line.
 ```bash 
 sed G
 ```
+### 3. Reverse print lines
+
+```bash
+sed '1!G;h;$!d'
+```
 
 ## Links
 * [man page](https://linux.die.net/man/1/sed)
