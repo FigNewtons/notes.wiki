@@ -88,3 +88,4 @@ sed '1!G;h;$!d'
 * [Branching](https://www.thegeekstuff.com/2009/12/unix-sed-tutorial-6-examples-for-sed-branching-operation/)
 * [One-liners explained](http://www.catonmat.net/blog/sed-one-liners-explained-part-one/)
 * [More examples](https://linuxconfig.org/learning-linux-commands-sed)
+* [Tutorial](http://www.grymoire.com/Unix/Sed.html)
